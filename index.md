@@ -168,6 +168,22 @@ layout: default
   </div>
 </section>
 
+<!-- PRESS -->
+<section id="press">
+  <div class="section-wrap fade-in">
+    <h2 class="section-title">Press</h2>
+    <div class="section-line"></div>
+    <div class="press-item">
+      <img class="press-cover" src="{{ site.baseurl }}/assets/images/press_burrn_2026_11.jpg" alt="BURRN! 2026年11月号" loading="lazy" onclick="openPosterModal(this.src)" />
+      <div class="press-text">
+        <p class="press-source">BURRN! &nbsp;·&nbsp; 2026.11</p>
+        <p lang="ko">일본 헤비메탈 전문지 BURRN! 2026년 11월호에 DELRIUM 1집 『DELUSION』 리뷰가 실렸습니다!!</p>
+        <p lang="ja">日本のヘヴィメタル専門誌『BURRN!』2026年11月号に、DELRIUMの1stフルアルバム『DELUSION』のレビューが掲載されました！！</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
 

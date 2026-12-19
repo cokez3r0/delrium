@@ -253,31 +253,48 @@
     - date: "10/4"
       day: "Sun"
       venue: "@Freebird"
+      time: "18:00"
+      poster: "poster_1004.jpg"
       popup:
-        title: "2026.10.04 (SUN) @Freebird"
+        title: "2026.10.04 (SUN) @Club Freebird"
         info: |
-          Details TBA. Stay tuned.
+          START PM 6:00
+          TICKET 30,000 KRW
+
+          ▸ LINE UP
+          anarki culture / DELRIUM / zipe krock / rawmn in cage / live forever
     - date: "10/24"
       day: "Sat"
       title: "델리움 1집 단독 쇼케이스"
       venue: "@HUKEZ"
+      time: "18:00"
+      poster: "poster_1024.jpg"
       popup:
-        title: "2026.10.24 (SAT) 델리움 1집 단독 쇼케이스 @HUKEZ"
+        title: "2026.10.24 (SAT) 『DELUSION』 RELEASE SHOWCASE @HUKEZ"
         info: |
           DELRIUM 1st Full Album 「DELUSION」 Showcase
-          with 급한노새
 
-          Details TBA. Stay tuned.
+          OPEN 17:30 / START 18:00
+          ADV 25,000 KRW / DOOR 35,000 KRW
+
+          OPENING GUEST 급한노새
     - date: "10/31"
       day: "Sat"
       title: "Halloween Visual Kei Special"
       venue: "@Hoi Polloi Nowon"
+      time: "20:00"
+      poster: "poster_1031.jpg"
       popup:
-        title: "2026.10.31 (SAT) Halloween Visual Kei Special @Hoi Polloi Nowon"
+        title: "2026.10.31 (SAT) DECADENCE Act2: Halloween @Hoi Polloi Nowon"
         info: |
-          Halloween Special Live
+          DELRIUM presents
+          NOWON HOI POLLOI STUDIO (Hwarang-ro 449 B1)
 
-          Details TBA. Stay tuned.
+          DOOR 7:30 PM / START 8:00 PM
+          25,000 KRW / In costume 15,000 KRW (at door only)
+
+          ▸ LINE UP
+          DELRIUM / STARRYWAVE / ABnormal Black
 
 - month: November 2026
   shows:
@@ -285,14 +302,31 @@
       day: "Sat"
       title: "Metal Pirates"
       venue: "@Busan Indie Station"
+      time: "18:00"
+      poster: "poster_1107.jpg"
+      popup:
+        title: "2026.11.07 (SAT) 17번째 메탈해적 METAL PIRATES @사상인디스테이션"
+        info: |
+          OPEN 17:30 / START 18:00
+          예매 20,000원 / 현매 30,000원
+          부산 사상구 광장로 83
+
+          ▸ LINE UP
+          OHAMMAR / MARA / DELRIUM / BLEEDSTONE / JACKKNIFE
     - date: "11/14"
       day: "Sat"
       title: "Purple Hall 3rd Anniversary"
       venue: "@Purple Hall"
+      time: "20:00"
+      poster: "poster_1114.jpg"
       popup:
-        title: "2026.11.14 (SAT) Purple Hall 3rd Anniversary @Purple Hall"
+        title: "2026.11.14 (SAT) Purple Hall 3rd Anniversary Live Vol. 4 @Purple Hall"
         info: |
-          Details TBA. Stay tuned.
+          START 20:00 / DOOR 10,000 KRW
+          6F 221, Pyeongchon-daero, Anyang-si
+
+          ▸ LINE UP
+          DELRIUM / ROOT / MONSTER LEAGUE / ZERO-G / UNDER DOG
 
 - month: December 2026
   shows:

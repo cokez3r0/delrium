@@ -789,3 +789,34 @@ footer {
   #hero::before { background-size: contain; background-position: center 35%; opacity: 0.45; }
   .hero-logo { width: 75vw; }
 }
+
+/* ── PRESS ── */
+.press-item {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.press-cover {
+  flex: 0 0 auto;
+  width: 200px;
+  height: auto;
+  border: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.press-source {
+  font-family: 'Cinzel', serif;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  color: var(--red);
+  margin-bottom: 1rem;
+}
+
+.press-text p + p { margin-top: .9rem; }
+.press-text p:not(.press-source) { color: var(--text); line-height: 1.9; }
+
+@media (max-width: 640px) {
+  .press-item { flex-direction: column; align-items: flex-start; }
+  .press-cover { width: 60%; max-width: 240px; }
+}
