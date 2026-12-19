@@ -67,8 +67,8 @@ layout: default
         <p class="member-name">silva</p>
         <p class="member-role">Vocal</p>
       </a>
-      <a class="member-card" href="https://www.instagram.com/h00.00.00n_delrium/" target="_blank">
-        <p class="member-name">H00n</p>
+      <a class="member-card" href="https://www.instagram.com/3ugene_delrium/" target="_blank">
+        <p class="member-name">EUGENE</p>
         <p class="member-role">Drums</p>
       </a>
     </div>
