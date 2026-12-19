@@ -349,6 +349,12 @@ nav {
   margin-bottom: .3rem;
 }
 
+/* Cinzel has no lowercase glyphs; names written in lowercase use the body face */
+.member-name--lower {
+  font-family: 'IM Fell English', serif;
+  font-size: 1.3rem;
+}
+
 .member-role {
   font-size: 0.72rem;
   letter-spacing: 2px;

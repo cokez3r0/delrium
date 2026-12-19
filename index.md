@@ -59,7 +59,7 @@ layout: default
         <p class="member-role">Bass</p>
       </a>
       <a class="member-card" href="https://www.instagram.com/chika_delrium/" target="_blank">
-        <p class="member-name">ch!ka</p>
+        <p class="member-name member-name--lower">c h ! k a</p>
         <p class="member-role">Guitar</p>
       </a>
       <a class="member-card" href="https://www.instagram.com/silva_delrium/" target="_blank">
@@ -67,7 +67,7 @@ layout: default
         <p class="member-role">Vocal</p>
       </a>
       <a class="member-card" href="https://www.instagram.com/3ugene_delrium/" target="_blank">
-        <p class="member-name">EUGENE</p>
+        <p class="member-name member-name--lower">3ugene</p>
         <p class="member-role">Drums</p>
       </a>
     </div>
