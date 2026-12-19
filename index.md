@@ -21,7 +21,6 @@ layout: default
 <!-- ALBUM -->
 <section id="album">
   <div class="section-wrap fade-in album-wrap">
-    <h2 class="album-line">Amnesia MV — OUT NOW</h2>
     <div class="album-mv">
       <button type="button" class="video-thumb" data-video-id="2CGqLoHZTDk" aria-label="Play DELRIUM - Amnesia [OFFICIAL MUSIC VIDEO]">
         <img src="https://i.ytimg.com/vi/2CGqLoHZTDk/maxresdefault.jpg" alt="DELRIUM - Amnesia [OFFICIAL MUSIC VIDEO]" loading="lazy" />
